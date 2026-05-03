@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Speech bubble with question mark -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8,8 L40,8 C42,8 44,10 44,12 L44,30 C44,32 42,34 40,34 L22,34 L14,42 L14,34 L8,34 C6,34 4,32 4,30 L4,12 C4,10 6,8 8,8 Z" />
+    <!-- Question mark cut-out -->
+    <path
+        android:fillColor="#FF1A0033"
+        android:pathData="M24,14 C20,14 17,17 17,21 L20,21 C20,18 22,16 24,16 C26,16 28,17.5 28,20 C28,22 26.5,23 25,24 C23.5,25 22.5,26 22.5,28 L25.5,28 C25.5,27 26,26.5 27,25.5 C29,24 31,22.5 31,20 C31,16.5 28,14 24,14 Z M22.5,29.5 L25.5,29.5 L25.5,32.5 L22.5,32.5 Z" />
+</vector>

@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="240dp"
+    android:viewportWidth="120"
+    android:viewportHeight="240">
+
+    <!-- Single-color silhouette: cap + neck + body. The whole drawable is tinted at runtime. -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,16 L72,16 L72,40 L70,40 L70,72 C70,76 74,80 78,84 C86,92 90,104 90,118 L90,212 C90,222 82,230 72,230 L48,230 C38,230 30,222 30,212 L30,118 C30,104 34,92 42,84 C46,80 50,76 50,72 L50,40 L48,40 Z" />
+
+    <!-- Slight inner highlight: a darker overlay shaped like the body, semi-transparent. -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M62,90 C66,90 68,92 70,96 L70,212 C70,218 66,222 62,222 L46,222 C42,222 38,218 38,212 L38,118 C38,108 40,100 44,94 L62,94 Z" />
+</vector>

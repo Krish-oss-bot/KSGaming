@@ -1,0 +1,377 @@
+<resources>
+    <string name="app_name">Truth or Dare</string>
+    <string name="title">Truth or Dare</string>
+    <string name="tap_to_flip">Tap the bottle to flip!</string>
+    <string name="flipping">Flipping…</string>
+    <string name="choose_prompt">Pick your fate</string>
+    <string name="truth">TRUTH</string>
+    <string name="dare">DARE</string>
+    <string name="flip_again">Flip Again</string>
+    <string name="skip">Skip</string>
+    <string name="pick_category">Choose a mode</string>
+
+    <string name="cat_friends">Friends</string>
+    <string name="cat_couples">Couples</string>
+    <string name="cat_family">Family</string>
+    <string name="cat_kids">Kids</string>
+    <string name="cat_strangers">Strangers</string>
+    <string name="cat_party">Party</string>
+    <string name="cat_adult">Adult</string>
+
+    <string name="home_title">Truth or Dare</string>
+    <string name="home_subtitle">Pick a mode to start playing</string>
+    <string name="adult_warning">18+ — bolder questions and dares</string>
+    <string name="back">Back</string>
+
+    <string name="setup_title">Player Setup</string>
+    <string name="num_players">Number of players</string>
+    <string name="player_names">Player names</string>
+    <string name="player_hint">Player %1$d</string>
+    <string name="start_game">Start Game</string>
+    <string name="minus">−</string>
+    <string name="plus">+</string>
+
+    <string name="turn_label">%1$s\'s turn</string>
+    <string name="next_up">Up next: %1$s</string>
+    <string name="round_label">ROUND %1$d</string>
+    <string name="picker_prompt">%1$s — pick your fate</string>
+    <string name="bottle_lands_on">Bottle lands on %1$s</string>
+
+    <!-- Default (kept for backwards compatibility / default category) -->
+    <string-array name="truths">
+        <item>What is your biggest fear?</item>
+        <item>What is the most embarrassing thing you have ever done?</item>
+        <item>Who was your first crush?</item>
+        <item>What is a secret you have never told anyone?</item>
+        <item>What is the worst lie you have ever told?</item>
+    </string-array>
+    <string-array name="dares">
+        <item>Do 10 push-ups right now.</item>
+        <item>Sing the chorus of your favourite song out loud.</item>
+        <item>Do your best impression of a celebrity.</item>
+        <item>Dance with no music for 30 seconds.</item>
+        <item>Do 20 jumping jacks.</item>
+    </string-array>
+
+    <!-- FRIENDS -->
+    <string-array name="truths_friends">
+        <item>Who in this group do you trust the most, and why?</item>
+        <item>What is the most embarrassing thing you have ever done in front of friends?</item>
+        <item>What is a secret you have never told anyone in this room?</item>
+        <item>Have you ever lied to someone in this group? About what?</item>
+        <item>What is your most awkward childhood memory?</item>
+        <item>Who was your first crush?</item>
+        <item>What is your guiltiest pleasure?</item>
+        <item>What is the silliest thing you have cried about as an adult?</item>
+        <item>What is the worst gift you have ever received?</item>
+        <item>Have you ever cheated on a test? When?</item>
+        <item>What is your most irrational fear?</item>
+        <item>Who in this room would you swap lives with for a day, and why?</item>
+        <item>What is the most rebellious thing you have ever done?</item>
+        <item>Who is your secret celebrity crush?</item>
+        <item>What is the meanest thing you have ever said to someone?</item>
+        <item>What is your biggest regret so far?</item>
+        <item>What is the strangest food combo you actually love?</item>
+        <item>What is one thing you wish you could change about yourself?</item>
+        <item>What is your most childish habit you still have?</item>
+        <item>Who in this room have you secretly been jealous of?</item>
+    </string-array>
+    <string-array name="dares_friends">
+        <item>Do 10 push-ups right now.</item>
+        <item>Sing the chorus of your favourite song out loud.</item>
+        <item>Speak in a British accent for the next 3 rounds.</item>
+        <item>Do your best impression of a celebrity.</item>
+        <item>Let someone post a status from your phone.</item>
+        <item>Dance with no music for 30 seconds.</item>
+        <item>Try to lick your elbow.</item>
+        <item>Do 20 jumping jacks.</item>
+        <item>Talk in a baby voice for the next 5 minutes.</item>
+        <item>Send a funny selfie to the third person in your contacts.</item>
+        <item>Show the last 5 photos in your gallery.</item>
+        <item>Do an impression of another player.</item>
+        <item>Hop on one foot for a full minute.</item>
+        <item>Pretend to be a chicken until your next turn.</item>
+        <item>Do your best runway walk across the room.</item>
+        <item>Speak only in questions for the next 2 minutes.</item>
+        <item>Try to do a cartwheel.</item>
+        <item>Whisper everything you say for the next 3 rounds.</item>
+        <item>Make up a 30-second rap about the person to your left.</item>
+        <item>Show off your best dance move.</item>
+    </string-array>
+
+    <!-- COUPLES -->
+    <string-array name="truths_couples">
+        <item>What was the moment you realised you liked your partner?</item>
+        <item>What is the most romantic thing your partner has ever done for you?</item>
+        <item>What is one habit of your partner you secretly find adorable?</item>
+        <item>What is one habit of your partner that drives you a little crazy?</item>
+        <item>Where did you imagine your first kiss being?</item>
+        <item>What is your favourite memory of us so far?</item>
+        <item>If you could relive any date we had, which one and why?</item>
+        <item>What is one thing you wish we did more often together?</item>
+        <item>What was your first impression of me?</item>
+        <item>What is something I do that always makes you smile?</item>
+        <item>What is a secret you have never told me?</item>
+        <item>What three words best describe how you feel about us right now?</item>
+        <item>What is one thing you have always wanted to ask me but never did?</item>
+        <item>What is the most thoughtful gift you ever received from me?</item>
+        <item>What was your worst date ever (not with me)?</item>
+        <item>What song reminds you of us?</item>
+        <item>What is something small I do that makes you feel loved?</item>
+        <item>If we had a free weekend with no rules, where would you take me?</item>
+        <item>What is one dream you would like us to chase together?</item>
+        <item>What is a fear you have about our future, and how can we work on it?</item>
+    </string-array>
+    <string-array name="dares_couples">
+        <item>Give your partner a 30-second compliment monologue.</item>
+        <item>Slow dance with your partner for one full minute, no music.</item>
+        <item>Recreate your first-date pose for a selfie.</item>
+        <item>Whisper three things you love about your partner in their ear.</item>
+        <item>Feed your partner the next snack with your eyes closed.</item>
+        <item>Do your best dramatic movie-kiss pose (cheek only is fine).</item>
+        <item>Write a 4-line poem about your partner and read it out loud.</item>
+        <item>Send your partner a sweet text right now, even though they are right there.</item>
+        <item>Give your partner a one-minute foot or shoulder rub.</item>
+        <item>Recreate the way you first met using props in the room.</item>
+        <item>Sing a love song chorus to your partner.</item>
+        <item>Do a couple\'s pose for a 5-photo photoshoot.</item>
+        <item>Tell your partner your three favourite memories with them.</item>
+        <item>Plan a 60-second pretend vacation out loud — destination, food, activity.</item>
+        <item>Give your partner three genuine compliments in three different accents.</item>
+        <item>Hold hands and stare into each other\'s eyes for 30 seconds without laughing.</item>
+        <item>Swap one piece of accessory (watch, hat, ring) for the next round.</item>
+        <item>Do a partner-yoga pose for 15 seconds.</item>
+        <item>Tell your partner the cheesiest pickup line you can invent on the spot.</item>
+        <item>Take a goofy synchronized photo together.</item>
+    </string-array>
+
+    <!-- FAMILY -->
+    <string-array name="truths_family">
+        <item>What is your favourite memory of our family?</item>
+        <item>Who is the funniest person in our family?</item>
+        <item>What is one thing you wish we did more as a family?</item>
+        <item>What family tradition do you secretly love the most?</item>
+        <item>Who in the family did you used to fight with the most as a kid?</item>
+        <item>What is one rule from when you were younger that you thought was unfair?</item>
+        <item>What is the silliest argument you remember our family having?</item>
+        <item>If you could swap rooms with anyone in the family for a day, who and why?</item>
+        <item>Who is the messiest person in the house? Be honest.</item>
+        <item>What is one thing you appreciate about each person here?</item>
+        <item>What is your earliest memory?</item>
+        <item>What was your favourite family vacation?</item>
+        <item>What family recipe is your absolute favourite?</item>
+        <item>What is one thing you learned from a family member that you still use today?</item>
+        <item>If our family were a TV show, what would it be called?</item>
+        <item>Who is the best at giving advice in the family?</item>
+        <item>What is a small thing someone here does that always makes you smile?</item>
+        <item>What is one habit you picked up from a family member?</item>
+        <item>What is the funniest thing a family pet has ever done?</item>
+        <item>What is one wish you have for our family this year?</item>
+    </string-array>
+    <string-array name="dares_family">
+        <item>Do your best impression of another family member.</item>
+        <item>Sing a song you used to sing as a kid.</item>
+        <item>Give every family member a one-line compliment.</item>
+        <item>Tell the family your favourite memory in under 30 seconds.</item>
+        <item>Recreate a family photo using whatever is in the room.</item>
+        <item>Do a 30-second silly dance for the family.</item>
+        <item>Tell a joke that has to make at least one person laugh.</item>
+        <item>Pretend to host a cooking show with the next snack you eat.</item>
+        <item>Give a 30-second stand-up bit about life in this house.</item>
+        <item>Do 10 jumping jacks while the family counts.</item>
+        <item>Speak in your best news-anchor voice for the next 2 minutes.</item>
+        <item>Hum a song and let the family guess what it is.</item>
+        <item>Help clear the table or tidy one spot before your next turn.</item>
+        <item>Take a goofy group selfie with the family.</item>
+        <item>Tell a 60-second story that begins with \"Once upon a time…\".</item>
+        <item>Pretend to be a tour guide of the living room for 30 seconds.</item>
+        <item>Do an exaggerated runway walk down the hallway.</item>
+        <item>Make up a 4-line song about your family.</item>
+        <item>Do your best impression of a baby.</item>
+        <item>Give the youngest in the room a piggyback for 10 seconds (if safe).</item>
+    </string-array>
+
+    <!-- KIDS (clean and friendly) -->
+    <string-array name="truths_kids">
+        <item>What is your favourite cartoon and why?</item>
+        <item>What is the silliest dream you have ever had?</item>
+        <item>What is your favourite food in the whole world?</item>
+        <item>If you could have any animal as a pet, what would it be?</item>
+        <item>What is your favourite game to play with friends?</item>
+        <item>What is the funniest joke you know?</item>
+        <item>If you could be a superhero for a day, who would you be?</item>
+        <item>What is your favourite thing to do on a holiday?</item>
+        <item>What is the best gift you have ever received?</item>
+        <item>What is your favourite ice-cream flavour?</item>
+        <item>If you could visit any place in the world, where would you go?</item>
+        <item>What is your favourite subject in school and why?</item>
+        <item>What do you want to be when you grow up?</item>
+        <item>Who is your best friend and why?</item>
+        <item>What is one thing that always makes you laugh?</item>
+        <item>If you could only eat one food forever, what would it be?</item>
+        <item>What is your favourite song to sing?</item>
+        <item>If toys could talk, what would yours say about you?</item>
+        <item>What is the bravest thing you have ever done?</item>
+        <item>What is the kindest thing someone has done for you?</item>
+    </string-array>
+    <string-array name="dares_kids">
+        <item>Hop on one foot for 20 seconds.</item>
+        <item>Make the silliest face you can.</item>
+        <item>Sing \"Twinkle, Twinkle, Little Star\" out loud.</item>
+        <item>Pretend to be a frog and hop around the room.</item>
+        <item>Roar like a lion as loud as you can.</item>
+        <item>Dance like a robot for 15 seconds.</item>
+        <item>Do 10 jumping jacks.</item>
+        <item>Spin around 5 times and try to walk straight.</item>
+        <item>Do your best impression of a chicken.</item>
+        <item>Tell a joke that makes someone laugh.</item>
+        <item>Speak in a tiny mouse voice for the next round.</item>
+        <item>Pretend to be a superhero saving the room for 30 seconds.</item>
+        <item>Make up a short song about your favourite snack.</item>
+        <item>Walk like a penguin for 30 seconds.</item>
+        <item>Do a silly dance until everyone laughs.</item>
+        <item>Try to balance a small object on your head for 15 seconds.</item>
+        <item>Pretend to be a teacher giving a lesson about cookies.</item>
+        <item>Make the loudest sneeze sound you can (pretend!).</item>
+        <item>Do a cartwheel or a giant jump.</item>
+        <item>Give everyone a high-five.</item>
+    </string-array>
+
+    <!-- STRANGERS / icebreakers -->
+    <string-array name="truths_strangers">
+        <item>What brought you here today?</item>
+        <item>What is something most people do not know about you at first?</item>
+        <item>What is your hometown like in three words?</item>
+        <item>What is one hobby you wish you had more time for?</item>
+        <item>What is your favourite way to spend a weekend?</item>
+        <item>What is the last book, show, or song that genuinely impressed you?</item>
+        <item>What is a small thing that always cheers you up?</item>
+        <item>If you could swap jobs with anyone for a week, who would it be?</item>
+        <item>What is one place on your travel bucket list?</item>
+        <item>What is your go-to comfort food?</item>
+        <item>What is something you are oddly good at?</item>
+        <item>What is the best advice you have ever received?</item>
+        <item>What is a skill you would love to learn this year?</item>
+        <item>What is the most spontaneous thing you have ever done?</item>
+        <item>If your life had a theme song, what would it be?</item>
+        <item>What is one thing you are proud of from this past year?</item>
+        <item>If you could have dinner with anyone living, who would it be?</item>
+        <item>What is a small risk you took that paid off?</item>
+        <item>What is your favourite kind of weather and why?</item>
+        <item>What is one thing you would like to be remembered for?</item>
+    </string-array>
+    <string-array name="dares_strangers">
+        <item>Introduce yourself in 3 fun facts.</item>
+        <item>Give a 30-second TED talk about something random in the room.</item>
+        <item>Show everyone your most-used emoji and explain why.</item>
+        <item>Share the last photo you took and tell the story behind it.</item>
+        <item>Demonstrate a small skill — anything you can do in 20 seconds.</item>
+        <item>Trade compliments with the person opposite you.</item>
+        <item>Tell a 30-second story from one of your travels.</item>
+        <item>Do your best impression of how you usually answer the phone.</item>
+        <item>Reveal what your phone wallpaper is and why.</item>
+        <item>Give a fake weather forecast for the room.</item>
+        <item>Tell a joke you actually find funny.</item>
+        <item>Sing or hum 5 seconds of a song stuck in your head.</item>
+        <item>Pose for a confident headshot — everyone votes on the best one.</item>
+        <item>Share a hot take on a totally harmless topic (pizza toppings, etc.).</item>
+        <item>Give a 15-second product pitch for the nearest object.</item>
+        <item>Start a sentence with \"You won\'t believe this, but…\" and improvise.</item>
+        <item>Demonstrate your signature dance move.</item>
+        <item>Speak in your best radio-host voice for 30 seconds.</item>
+        <item>Tell the group a tiny win from your week.</item>
+        <item>Share an opinion you would defend in a friendly debate.</item>
+    </string-array>
+
+    <!-- PARTY (a bit bolder) -->
+    <string-array name="truths_party">
+        <item>What is the wildest thing you have ever done at a party?</item>
+        <item>What is the worst dance move you have ever attempted in public?</item>
+        <item>Who is the worst dancer in the room? Be honest.</item>
+        <item>What is the most embarrassing song on your playlist?</item>
+        <item>What is the strangest thing you have ever eaten on a dare?</item>
+        <item>What is the most dramatic thing you have ever done for attention?</item>
+        <item>What is your most overused emoji and why?</item>
+        <item>What is your karaoke go-to song?</item>
+        <item>Who in this room would you trust with your phone for an hour?</item>
+        <item>What is the worst outfit you ever thought looked great?</item>
+        <item>What is your most ridiculous shower thought?</item>
+        <item>What is the cringiest thing you have posted online?</item>
+        <item>If you had to give yourself a nickname, what would it be?</item>
+        <item>Who in this room has the funniest laugh?</item>
+        <item>What is your most-used pickup line, real or imagined?</item>
+        <item>What is the worst movie you secretly love?</item>
+        <item>What is the most ridiculous lie you got away with?</item>
+        <item>What is the most rebellious thing you did as a teenager?</item>
+        <item>What was your most embarrassing autocorrect fail?</item>
+        <item>What is one thing you would do if you knew nobody was watching?</item>
+    </string-array>
+    <string-array name="dares_party">
+        <item>Do your best dance move for 20 seconds — no music.</item>
+        <item>Sing the chorus of a song everyone in the room will recognise.</item>
+        <item>Let the group pick a filter and post a selfie to your story.</item>
+        <item>Do a dramatic reading of the last text you sent.</item>
+        <item>Speak in an exaggerated accent for the next 3 rounds.</item>
+        <item>Do 15 push-ups or 25 jumping jacks — your choice.</item>
+        <item>Let the person on your left choose your next song.</item>
+        <item>Do your best catwalk strut across the room.</item>
+        <item>Tell a 30-second story using only made-up words.</item>
+        <item>Show the last meme you saved and explain why it is funny.</item>
+        <item>Make up a 4-line rap about everyone in the circle.</item>
+        <item>Pretend to be a hype-person for the next player\'s turn.</item>
+        <item>Do the worm or attempt your best floor move.</item>
+        <item>Try to balance a cup on your head and walk a few steps.</item>
+        <item>Speak only in song lyrics for the next minute.</item>
+        <item>Recreate a famous album cover with what is in the room.</item>
+        <item>Do a 30-second karaoke performance, pretend mic and all.</item>
+        <item>Tell the most exaggerated story you can about your day.</item>
+        <item>Take a selfie pulling the goofiest face possible.</item>
+        <item>Do your best lip-sync of any song chosen by the group.</item>
+    </string-array>
+
+    <!-- ADULT (18+, bolder party prompts — flirty / personal but not explicit) -->
+    <string-array name="truths_adult">
+        <item>Who in this room would you most want to be stuck in an elevator with?</item>
+        <item>What is the wildest thing you have ever done on a date?</item>
+        <item>What is the most you have ever spent on one night out?</item>
+        <item>What is your most embarrassing dating-app story?</item>
+        <item>Who was the worst kisser you have ever kissed?</item>
+        <item>What is the most embarrassing reason you have called in sick to work?</item>
+        <item>What is something you have done that you would never tell your parents?</item>
+        <item>What is the boldest text you have ever sent — and to whom?</item>
+        <item>What is the worst lie you ever told a partner?</item>
+        <item>What is the strangest place you have ever woken up?</item>
+        <item>If you had to swipe right on someone in this room, who would it be?</item>
+        <item>What is the most rebellious thing you did in your twenties?</item>
+        <item>What is the best comeback you wish you had said but didn\'t?</item>
+        <item>What is the hardest you have ever laughed at someone else\'s expense?</item>
+        <item>What is a habit of yours your friends would be shocked to learn about?</item>
+        <item>What is the worst hangover story you can share?</item>
+        <item>Who in this room would survive longest at a 3-day festival with no plans?</item>
+        <item>What is the most outrageous thing you have done to impress someone?</item>
+        <item>Who is the celebrity you would absolutely break your rules for?</item>
+        <item>What is a dating red flag you have ignored more than once?</item>
+    </string-array>
+    <string-array name="dares_adult">
+        <item>Take a sip of whatever the group picks for you.</item>
+        <item>Send a flirty (but harmless) text to the last person you matched with.</item>
+        <item>Recreate your worst dance move from a night out.</item>
+        <item>Show the group your most-used emoji and explain why.</item>
+        <item>Do a 30-second dramatic monologue about your love life.</item>
+        <item>Let the group write a one-line bio for your dating profile.</item>
+        <item>Reveal the screen-time stat for your most-used app.</item>
+        <item>Show the last 3 selfies in your camera roll.</item>
+        <item>Read out the last 5 emojis you sent to anyone.</item>
+        <item>Do a runway walk across the room with your most confident face.</item>
+        <item>Pretend to give a bartender pep-talk to the next player.</item>
+        <item>Lip-sync the chorus of a guilty-pleasure song the group picks.</item>
+        <item>Send a screenshot of your most-played song to a friend.</item>
+        <item>Do an impression of yourself trying to flirt at 2am.</item>
+        <item>Let the group choose a new contact name for someone in your phone for 24 hours.</item>
+        <item>Show the last \"haha\" reaction you sent and the message that earned it.</item>
+        <item>Recreate a famous movie kiss scene — with a pillow.</item>
+        <item>Tell your most over-the-top story like you\'re pitching it as a movie.</item>
+        <item>Do your best impression of an over-confident first date.</item>
+        <item>Strike three power poses while the group rates them.</item>
+    </string-array>
+</resources>

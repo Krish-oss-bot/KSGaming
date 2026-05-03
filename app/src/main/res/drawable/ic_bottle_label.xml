@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="240dp"
+    android:viewportWidth="120"
+    android:viewportHeight="240">
+
+    <!-- Cream label rectangle with subtle border -->
+    <path
+        android:fillColor="#FFFFF8E1"
+        android:strokeColor="#FFE0A800"
+        android:strokeWidth="1.5"
+        android:pathData="M36,140 L84,140 L84,180 L36,180 Z" />
+
+    <!-- Direction arrow -->
+    <path
+        android:fillColor="#FFD32F2F"
+        android:pathData="M48,150 L72,150 L72,162 L80,162 L60,176 L40,162 L48,162 Z" />
+
+    <!-- Cap ridges (visible regardless of tint) -->
+    <path
+        android:fillColor="#80000000"
+        android:pathData="M48,22 L72,22 L72,24 L48,24 Z M48,28 L72,28 L72,30 L48,30 Z M48,34 L72,34 L72,36 L48,36 Z" />
+</vector>
