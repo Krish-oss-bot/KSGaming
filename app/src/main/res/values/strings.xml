@@ -1,5 +1,9 @@
 <resources>
-    <string name="app_name">Truth or Dare</string>
+    <string name="app_name">Truth or Dare Offline</string>
+    <string name="admob_app_id">ca-app-pub-2931206846839629~1913886503</string>
+    <string name="admob_banner_unit_id">ca-app-pub-2931206846839629/7337603579</string>
+    <string name="admob_interstitial_unit_id">ca-app-pub-2931206846839629/6613655207</string>
+    <string name="admob_app_open_unit_id">ca-app-pub-2931206846839629/9556572802</string>
     <string name="title">Truth or Dare</string>
     <string name="tap_to_flip">Tap the bottle to flip!</string>
     <string name="flipping">Flipping…</string>

@@ -4,17 +4,20 @@ import android.content.Intent
 import android.os.Bundle
 import android.view.Gravity
 import android.widget.GridLayout
+import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.res.ResourcesCompat
+import com.google.android.gms.ads.AdView
 
 class HomeActivity : AppCompatActivity() {
 
     private lateinit var grid: GridLayout
     private lateinit var haptics: Haptics
+    private var bannerAdView: AdView? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -23,9 +26,12 @@ class HomeActivity : AppCompatActivity() {
         haptics = Haptics(this)
         grid = findViewById(R.id.categoryGrid)
         buildGrid()
+        bannerAdView = BannerAds.loadInto(this, findViewById<FrameLayout>(R.id.bannerAdContainer))
+        InterstitialAds.preload(this)
     }
 
     override fun onDestroy() {
+        bannerAdView?.destroy()
         haptics.cancel()
         super.onDestroy()
     }

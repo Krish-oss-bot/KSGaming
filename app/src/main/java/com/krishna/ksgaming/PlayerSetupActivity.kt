@@ -10,11 +10,13 @@ import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.EditText
+import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.res.ResourcesCompat
+import com.google.android.gms.ads.AdView
 
 class PlayerSetupActivity : AppCompatActivity() {
 
@@ -27,6 +29,7 @@ class PlayerSetupActivity : AppCompatActivity() {
     private lateinit var nameList: LinearLayout
     private lateinit var startBtn: Button
     private lateinit var setupBackBtn: ImageView
+    private var bannerAdView: AdView? = null
 
     private val haptics by lazy { Haptics(this) }
     private val prefs by lazy { getSharedPreferences("tod_prefs", Context.MODE_PRIVATE) }
@@ -54,6 +57,8 @@ class PlayerSetupActivity : AppCompatActivity() {
         setupCategoryLabel.background = ResourcesCompat.getDrawable(
             resources, category.cardBgRes, theme
         )
+        bannerAdView = BannerAds.loadInto(this, findViewById<FrameLayout>(R.id.bannerAdContainer))
+        InterstitialAds.preload(this)
 
         playerCount = prefs.getInt(PREF_PLAYER_COUNT, DEFAULT_COUNT).coerceIn(MIN, MAX)
         savedNames.clear()
@@ -81,6 +86,7 @@ class PlayerSetupActivity : AppCompatActivity() {
     }
 
     override fun onDestroy() {
+        bannerAdView?.destroy()
         haptics.cancel()
         super.onDestroy()
     }
@@ -165,10 +171,12 @@ class PlayerSetupActivity : AppCompatActivity() {
             .putString(PREF_PLAYER_NAMES, finalNames.joinToString(NAME_DELIMITER))
             .apply()
 
-        val intent = Intent(this, MainActivity::class.java)
+        InterstitialAds.showBeforeGameIfReady(this) {
+            val intent = Intent(this, MainActivity::class.java)
             .putExtra(HomeActivity.EXTRA_CATEGORY_ID, category.id)
             .putStringArrayListExtra(EXTRA_PLAYER_NAMES, ArrayList(finalNames))
-        startActivity(intent)
+            startActivity(intent)
+        }
     }
 
     private fun loadNames(count: Int): List<String> {
